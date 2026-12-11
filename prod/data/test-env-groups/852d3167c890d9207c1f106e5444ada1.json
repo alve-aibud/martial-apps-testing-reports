@@ -1,0 +1,1 @@
+{"id":"852d3167c890d9207c1f106e5444ada1","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:224:11","name":"SMK-041 - Pacific (BC): a class 20 min ago, on the site's clock, is refused @SMK-041 @destructive","status":"passed","testResultsByEnv":{"default":"122fa3e368607310b2555bf29dbcc358"}}

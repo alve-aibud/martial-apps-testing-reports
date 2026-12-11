@@ -1,0 +1,1 @@
+{"id":"b291a8abc00a773e4f29593c93ee3442","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-040 - Central (MB): a exam 20 min from now, on the site's clock, is stored at that real time @SMK-040 @destructive","status":"passed","testResultsByEnv":{"default":"ca5951d908fd12cb2b759f9f4fe7a2f3"}}

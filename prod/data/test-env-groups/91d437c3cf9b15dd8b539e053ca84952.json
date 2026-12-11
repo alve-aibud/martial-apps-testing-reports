@@ -1,0 +1,1 @@
+{"id":"91d437c3cf9b15dd8b539e053ca84952","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-041 - Eastern (ON): a class 20 min from now, on the site's clock, is stored at that real time @SMK-041 @destructive","status":"passed","testResultsByEnv":{"default":"b7b04fea3dc8ee00e04a14bea3e839e5"}}

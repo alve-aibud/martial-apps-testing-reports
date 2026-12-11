@@ -1,0 +1,1 @@
+{"id":"0c59e23440e02ecfcb25b6a785ce298d","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-041 - Mountain (AB): a class 20 min from now, on the site's clock, is stored at that real time @SMK-041 @destructive","status":"passed","testResultsByEnv":{"default":"f68f8b7abdc63c4a583cde4b445c5b5e"}}

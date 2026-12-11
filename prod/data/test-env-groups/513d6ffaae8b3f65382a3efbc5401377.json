@@ -1,0 +1,1 @@
+{"id":"513d6ffaae8b3f65382a3efbc5401377","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-040 - Mountain (AB): a exam 20 min from now, on the site's clock, is stored at that real time @SMK-040 @destructive","status":"passed","testResultsByEnv":{"default":"8701cd36079ffd2eeaf1e93714ec9dfe"}}
