@@ -72,14 +72,19 @@
         <h2>Staging &rarr;</h2>
         <p>dev-staging.martialapps.com &mdash; its own club and seeded accounts. Expect more reds than dev while its backend catches up.</p>
       </a>
+      <a class="card" href="./prod/">
+        <span class="env">prod</span>
+        <h2>Prod &rarr;</h2>
+        <p>app.martialapps.com &mdash; a dedicated, unpublished test club with its own accounts. Club-creation tests never run here.</p>
+      </a>
     </div>
 
     <p class="note">
       Each environment publishes into its own folder, so a run of one never
-      overwrites the other's report. <strong>Some failures are expected</strong> &mdash;
-      a handful of tests are red on purpose and report open app bugs, and staging is
-      missing a test-only endpoint the exam scenarios need. Check the run's own
-      summary before treating a red as new.
+      overwrites another's report. <strong>Some failures are expected</strong> &mdash;
+      three tests are red on purpose and report open app bugs, and staging and prod
+      can trail dev while their deployments catch up. Check the run's own summary
+      before treating a red as new.
     </p>
   </div>
 </body>
