@@ -1,1 +1,1 @@
-{"id":"e76671e48843e26a3fa14710bda04a5a","fullName":"specs/smoke-testing/08-class-creation/owner.create-class.spec.ts:52:7","name":"OWP-006 - a one-off class is created in a room @OWP-006 @destructive","status":"passed","testResultsByEnv":{"default":"f9ff53fbd304231c67548b1f0501f99b"}}
+{"id":"e76671e48843e26a3fa14710bda04a5a","fullName":"specs/smoke-testing/08-class-creation/owner.create-class.spec.ts:52:7","name":"OWP-006 - a one-off class is created in a room @OWP-006 @destructive","status":"passed","testResultsByEnv":{"default":"2ba7845cb24bb3fb5193d8f70bc4dcad"}}
