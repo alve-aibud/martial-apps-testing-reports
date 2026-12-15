@@ -1,1 +1,1 @@
-{"id":"5dd281c66f0cae68f20859e3a3745e31","fullName":"specs/smoke-testing/08-class-creation/owner.create-room.spec.ts:36:7","name":"OWP-004 - a new room is created and listed @OWP-004 @destructive","status":"passed","testResultsByEnv":{"default":"f62330430d889b21e68b8f6b3415a025"}}
+{"id":"5dd281c66f0cae68f20859e3a3745e31","fullName":"specs/smoke-testing/08-class-creation/owner.create-room.spec.ts:36:7","name":"OWP-004 - a new room is created and listed @OWP-004 @destructive","status":"passed","testResultsByEnv":{"default":"9ffaa9b2df96c6629409a621e901b5bd"}}
