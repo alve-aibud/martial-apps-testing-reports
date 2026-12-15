@@ -1,1 +1,1 @@
-{"id":"03d10b55cbdce57aebbf44cd097e42fc","fullName":"specs/smoke-testing/08-class-creation/owner.create-events.spec.ts:220:7","name":"OWP-008 - an owner can create a one-off workshop @OWP-008 @destructive","status":"passed","testResultsByEnv":{"default":"a5639b7be50c6fd27f9582f79e05fa56"}}
+{"id":"03d10b55cbdce57aebbf44cd097e42fc","fullName":"specs/smoke-testing/08-class-creation/owner.create-events.spec.ts:220:7","name":"OWP-008 - an owner can create a one-off workshop @OWP-008 @destructive","status":"passed","testResultsByEnv":{"default":"0d6647e5323a5876b9a2961a685b05b6"}}
