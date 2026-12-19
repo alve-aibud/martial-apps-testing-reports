@@ -1,0 +1,1 @@
+{"id":"911ebc2788faf9176b8d6561e0ba1cc9","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-040 - Newfoundland (NL): a exam 20 min from now, on the site's clock, is stored at that real time @SMK-040 @destructive","status":"passed","testResultsByEnv":{"default":"7fbecfbc75eff16bf1a3880f12ab1c87"}}
