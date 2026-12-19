@@ -1,1 +1,1 @@
-{"id":"1feabbe9c7739b7ec425e39eb4b1c869","fullName":"specs/smoke-testing/04-navigation-core-ui/co-owner.allowed.spec.ts:113:9","name":"OWS-001 - co-owner reaches History @OWS-001","status":"passed","testResultsByEnv":{"default":"ce7b0dbc3564cd0fe1a8756bd93c238b"}}
+{"id":"1feabbe9c7739b7ec425e39eb4b1c869","fullName":"specs/smoke-testing/04-navigation-core-ui/co-owner.allowed.spec.ts:113:9","name":"OWS-001 - co-owner reaches History @OWS-001","status":"failed","testResultsByEnv":{"default":"ad186f23d2dfa3f4dee8cd34496c22fd"}}

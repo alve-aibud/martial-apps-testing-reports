@@ -1,0 +1,1 @@
+{"id":"b2ec4e4e06f65eedea787824467140a4","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-041 - Pacific (BC): a class 20 min from now, on the site's clock, is stored at that real time @SMK-041 @destructive","status":"passed","testResultsByEnv":{"default":"5af6258a98ba8cf0ce7cab9fde19b5a2"}}

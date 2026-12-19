@@ -1,0 +1,1 @@
+{"id":"96ad4ec6b16cd38dced1a2272d5f43d1","fullName":"specs/smoke-testing/08-class-creation/owner.canada-timezone-scheduling.spec.ts:139:11","name":"SMK-040 - Atlantic (NS): a exam 20 min from now, on the site's clock, is stored at that real time @SMK-040 @destructive","status":"passed","testResultsByEnv":{"default":"5f96b48c180028fc4feb1519d46e8b51"}}

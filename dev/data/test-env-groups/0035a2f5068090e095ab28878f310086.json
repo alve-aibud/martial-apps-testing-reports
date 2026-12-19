@@ -1,1 +1,1 @@
-{"id":"0035a2f5068090e095ab28878f310086","fullName":"specs/smoke-testing/04-navigation-core-ui/owner.allowed.spec.ts:36:7","name":"owner reaches History @positive-control","status":"passed","testResultsByEnv":{"default":"b9ec8f882b395b1f950b40c13d9a1ce1"}}
+{"id":"0035a2f5068090e095ab28878f310086","fullName":"specs/smoke-testing/04-navigation-core-ui/owner.allowed.spec.ts:36:7","name":"owner reaches History @positive-control","status":"failed","testResultsByEnv":{"default":"2031184e18f14bb12bf9e6d879f99275"}}
